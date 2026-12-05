@@ -1,0 +1,7 @@
+این بسته سورس Flutter است. برای ایجاد فایل‌های پلتفرم کامل:
+1) Flutter stable را نصب کنید.
+2) در پوشه والد اجرا کنید: flutter create --platforms=android --org com.example ney_navaz
+3) فایل‌های lib، pubspec.yaml، assets و AndroidManifest.xml این بسته را روی پروژه تازه کپی/جایگزین کنید.
+4) flutter pub get
+5) flutter run
+6) flutter build apk --release
